@@ -1,1 +1,1 @@
-KTANExpert created by Reese Ford Copywrite 2022
+KTANExpert created by Reese Ford Copyright 2022
