@@ -1,5 +1,3 @@
-# Module Instructions
-
 ## How to read these instructions
 For every completed module in this Expert, there are accompanying instructions on how to properly input details and comply with instructions.
 Every module has a description with basic instructions, as well as an example with real-world modules with what the player enters and what the expert outputs
